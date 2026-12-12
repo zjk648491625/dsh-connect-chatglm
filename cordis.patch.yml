@@ -3,4 +3,4 @@
 # flow is started and no environment variable is required.
 - insert:
     - id: account-chatglm
-      name: dsh-connect-chatglm
+      name: '@zjk01/dsh-connect-chatglm'
