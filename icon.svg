@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="智谱清言">
+  <defs>
+    <linearGradient id="cg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b6ef6"/>
+      <stop offset="0.55" stop-color="#6a4df5"/>
+      <stop offset="1" stop-color="#9b3df0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#cg)"/>
+  <path d="M22 20h20v6H22zM22 30h14v6H22zM22 40h20v6H22z" fill="#fff" opacity="0.92"/>
+  <circle cx="44" cy="33" r="7" fill="none" stroke="#fff" stroke-width="3" opacity="0.92"/>
+  <path d="M49.4 38.4L55 44" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

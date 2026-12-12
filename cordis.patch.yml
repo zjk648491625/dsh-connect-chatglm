@@ -1,0 +1,6 @@
+# Load the 智谱清言 account surface without touching the profile's default model.
+# The plugin reads the desktop client's existing cookies; no separate login
+# flow is started and no environment variable is required.
+- insert:
+    - id: account-chatglm
+      name: dsh-connect-chatglm
