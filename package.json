@@ -2,7 +2,7 @@
   "name": "@zjk01/dsh-connect-chatglm",
   "displayName": "DSH Connect 智谱清言",
   "description": "把本机已登录的智谱清言客户端的账号接入 DeepSeek Harness：零配置读取本地登录态、显示积分余额与积分明细、每日签到自动续期 — surface the signed-in 智谱清言 account in DSH with its points balance, ledger and daily check-in, no token copy needed.",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "license": "MIT",
   "private": false,
   "publishConfig": {
