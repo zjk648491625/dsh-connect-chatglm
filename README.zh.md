@@ -34,7 +34,7 @@ dsh plugin install file:D:/path/to/dsh-connect-chatglm
 或在 profile 的 `package.json` 里加依赖并启用 `include` 行：
 
 ```jsonc
-{ "dependencies": { "dsh-connect-chatglm": "file:../../../插件/dsh-connect-chatglm" } }
+npx dsh plugin add @zjk01/dsh-connect-chatglm
 ```
 
 ```yaml

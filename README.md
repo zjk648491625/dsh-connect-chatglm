@@ -34,7 +34,7 @@ dsh plugin install file:D:/path/to/dsh-connect-chatglm
 Or add the dependency to the profile and enable its `include` row:
 
 ```jsonc
-{ "dependencies": { "dsh-connect-chatglm": "file:../../../插件/dsh-connect-chatglm" } }
+npx dsh plugin add @zjk01/dsh-connect-chatglm
 ```
 
 ```yaml
