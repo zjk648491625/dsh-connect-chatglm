@@ -6,4 +6,5 @@ Thumbs.db
 *-bak
 *.bak
 .vscode/
-.idea/*.bak-globalscope-*
+.idea/
+*.bak-globalscope-*
